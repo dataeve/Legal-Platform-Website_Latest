@@ -1,0 +1,528 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Draft Templates | Legal Re-entry</title>
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+    <nav class="navbar">
+        <div class="container">
+            <div class="logo">Legal Re-entry Hub</div>
+            <ul class="nav-menu">
+                <li><a href="index.html">Home</a></li>
+                <li><a href="plan.html">Plan</a></li>
+                <li><a href="templates.html" class="active">Templates</a></li>
+                <li><a href="templates-detail.html">Full Templates</a></li>
+                <li><a href="study.html">Study</a></li>
+                <li><a href="examples.html">Examples</a></li>
+                <li><a href="checklists.html">Checklists</a></li>
+            </ul>
+        </div>
+    </nav>
+
+    <header class="hero">
+        <div class="container">
+            <h1>Draft Template Library</h1>
+            <p class="subtitle">47+ Reusable Templates for Kerala Practice</p>
+            <p class="lead">Ready-to-adapt skeletons for civil, banking, writs, bail, MACT, land, corporate, and more</p>
+        </div>
+    </header>
+
+    <section>
+        <div class="container">
+            <div class="search-box">
+                <input type="text" id="searchTemplates" placeholder="Search templates...">
+            </div>
+
+            <div class="template-detail">
+                <h3>How to Use Templates</h3>
+                <ol style="margin-left: 2rem;">
+                    <li>Fill <strong>master-variable-sheet.md</strong> once per matter</li>
+                    <li>Pull records from <a href="resources.html#sources">Kerala data sources</a> (eCourts, e-Rekha, Vahan, etc.)</li>
+                    <li>Copy template → <code>ClientMatter_v1.md</code></li>
+                    <li>Edit facts; delete inapplicable sections</li>
+                    <li><strong>Senior review</strong> before filing</li>
+                    <li>Check forum (some matters need appeals before writs)</li>
+                </ol>
+                <p><strong>Location:</strong> <code>legal-reentry-india/07-reusable-drafts/</code></p>
+            </div>
+
+            <div id="templateCategories">
+                
+                <!-- Civil & Execution -->
+                <div class="template-detail">
+                    <h3>🏛️ Civil & Execution (5)</h3>
+                    <table>
+                        <thead>
+                            <tr>
+                                <th>Template</th>
+                                <th>Use For</th>
+                                <th>Forum</th>
+                            </tr>
+                        </thead>
+                        <tbody>
+                            <tr>
+                                <td><strong>civil-plaint-money-suit.md</strong></td>
+                                <td>Money recovery / loan default</td>
+                                <td>District Court, Ernakulam</td>
+                            </tr>
+                            <tr>
+                                <td><strong>civil-written-statement.md</strong></td>
+                                <td>Defendant reply in civil suit</td>
+                                <td>Same as suit</td>
+                            </tr>
+                            <tr>
+                                <td><strong>civil-interlocutory-application-o39.md</strong></td>
+                                <td>Temporary injunction / status quo</td>
+                                <td>Pending suit</td>
+                            </tr>
+                            <tr>
+                                <td><strong>civil-execution-application-o21.md</strong></td>
+                                <td>Execution of decree</td>
+                                <td>Executing court</td>
+                            </tr>
+                            <tr>
+                                <td><strong>civil-petition-lok-adalat-compromise.md</strong></td>
+                                <td>Record settlement</td>
+                                <td>Pending forum</td>
+                            </tr>
+                        </tbody>
+                    </table>
+                </div>
+
+                <!-- Bail -->
+                <div class="template-detail">
+                    <h3>🔓 Bail (7 scenarios)</h3>
+                    <p><strong>Start with:</strong> bail-guide-scenarios-overview.md</p>
+                    <table>
+                        <thead>
+                            <tr>
+                                <th>Template</th>
+                                <th>When</th>
+                                <th>Forum</th>
+                            </tr>
+                        </thead>
+                        <tbody>
+                            <tr>
+                                <td><strong>bail-application-regular-439.md</strong></td>
+                                <td>After arrest — general criminal</td>
+                                <td>Sessions / Kerala HC</td>
+                            </tr>
+                            <tr>
+                                <td><strong>bail-application-anticipatory-438.md</strong></td>
+                                <td>Apprehension of arrest</td>
+                                <td>Sessions / Kerala HC</td>
+                            </tr>
+                            <tr>
+                                <td><strong>bail-default-167-2.md</strong></td>
+                                <td>60/90-day investigation not complete</td>
+                                <td>Magistrate / Sessions</td>
+                            </tr>
+                            <tr>
+                                <td><strong>bail-application-ni-138.md</strong></td>
+                                <td>Cheque dishonour proceedings</td>
+                                <td>JMFC / Sessions</td>
+                            </tr>
+                            <tr>
+                                <td><strong>bail-application-economic-offences.md</strong></td>
+                                <td>420, 406, breach of trust</td>
+                                <td>Sessions / Kerala HC</td>
+                            </tr>
+                            <tr>
+                                <td><strong>bail-cancellation-application.md</strong></td>
+                                <td>Cancel bail (prosecution)</td>
+                                <td>Same as bail order</td>
+                            </tr>
+                        </tbody>
+                    </table>
+                </div>
+
+                <!-- Writs -->
+                <div class="template-detail">
+                    <h3>⚖️ Constitutional Writs (5 types + general)</h3>
+                    <p><strong>Start with:</strong> writs-guide-five-types.md</p>
+                    <table>
+                        <thead>
+                            <tr>
+                                <th>Writ</th>
+                                <th>Purpose</th>
+                                <th>Template</th>
+                            </tr>
+                        </thead>
+                        <tbody>
+                            <tr>
+                                <td><strong>Habeas Corpus</strong></td>
+                                <td>Illegal detention / custody</td>
+                                <td>writ-habeas-corpus-226.md</td>
+                            </tr>
+                            <tr>
+                                <td><strong>Mandamus</strong></td>
+                                <td>Compel public authority to act</td>
+                                <td>writ-mandamus-226.md</td>
+                            </tr>
+                            <tr>
+                                <td><strong>Certiorari</strong></td>
+                                <td>Quash order already passed</td>
+                                <td>writ-certiorari-226.md</td>
+                            </tr>
+                            <tr>
+                                <td><strong>Prohibition</strong></td>
+                                <td>Stop tribunal exceeding jurisdiction</td>
+                                <td>writ-prohibition-226.md</td>
+                            </tr>
+                            <tr>
+                                <td><strong>Quo Warranto</strong></td>
+                                <td>Challenge public office holding</td>
+                                <td>writ-quo-warranto-226.md</td>
+                            </tr>
+                            <tr>
+                                <td><strong>General / SARFAESI</strong></td>
+                                <td>Combined grounds</td>
+                                <td>writ-petition-art226-kerala-hc.md</td>
+                            </tr>
+                            <tr>
+                                <td><strong>Counter Affidavit</strong></td>
+                                <td>Respondent reply</td>
+                                <td>writ-reply-affidavit.md</td>
+                            </tr>
+                        </tbody>
+                    </table>
+                </div>
+
+                <!-- Appeals -->
+                <div class="template-detail">
+                    <h3>📜 Appeals (2)</h3>
+                    <table>
+                        <thead>
+                            <tr>
+                                <th>Template</th>
+                                <th>Use For</th>
+                            </tr>
+                        </thead>
+                        <tbody>
+                            <tr>
+                                <td><strong>appeal-regular-appeal-memorandum.md</strong></td>
+                                <td>Regular appeal (District → Kerala HC)</td>
+                            </tr>
+                            <tr>
+                                <td><strong>appeal-miscellaneous-appeal.md</strong></td>
+                                <td>Appeal against interim order</td>
+                            </tr>
+                        </tbody>
+                    </table>
+                </div>
+
+                <!-- Banking & DRT -->
+                <div class="template-detail">
+                    <h3>🏦 Banking & DRT (5)</h3>
+                    <table>
+                        <thead>
+                            <tr>
+                                <th>Template</th>
+                                <th>Use For</th>
+                                <th>Forum</th>
+                            </tr>
+                        </thead>
+                        <tbody>
+                            <tr>
+                                <td><strong>banking-drt-original-application.md</strong></td>
+                                <td>Bank recovery OA</td>
+                                <td>DRT Ernakulam</td>
+                            </tr>
+                            <tr>
+                                <td><strong>banking-drt-written-statement.md</strong></td>
+                                <td>Borrower reply in DRT</td>
+                                <td>DRT Ernakulam</td>
+                            </tr>
+                            <tr>
+                                <td><strong>banking-sarfaesi-sa-drt.md</strong></td>
+                                <td>Securitisation Application (borrower challenge)</td>
+                                <td>DRT Ernakulam</td>
+                            </tr>
+                            <tr>
+                                <td><strong>banking-ni-138-complaint.md</strong></td>
+                                <td>Cheque dishonour complaint</td>
+                                <td>JMFC / Metropolitan Magistrate</td>
+                            </tr>
+                            <tr>
+                                <td><strong>banking-legal-notice-demand.md</strong></td>
+                                <td>Pre-litigation demand / §138 notice</td>
+                                <td>Pre-filing</td>
+                            </tr>
+                        </tbody>
+                    </table>
+                </div>
+
+                <!-- Insurance -->
+                <div class="template-detail">
+                    <h3>🏥 Insurance (4)</h3>
+                    <table>
+                        <thead>
+                            <tr>
+                                <th>Template</th>
+                                <th>Use For</th>
+                                <th>Forum</th>
+                            </tr>
+                        </thead>
+                        <tbody>
+                            <tr>
+                                <td><strong>insurance-consumer-complaint.md</strong></td>
+                                <td>Claim repudiation (individual)</td>
+                                <td>Consumer Commission, Ernakulam</td>
+                            </tr>
+                            <tr>
+                                <td><strong>insurance-civil-suit-indemnity.md</strong></td>
+                                <td>High-value / commercial policy</td>
+                                <td>District Court / Commercial Court</td>
+                            </tr>
+                            <tr>
+                                <td><strong>insurance-ombudsman-complaint.md</strong></td>
+                                <td>Pre-forum complaint</td>
+                                <td>Insurance Ombudsman, Kerala</td>
+                            </tr>
+                            <tr>
+                                <td><strong>insurance-life-claim-repudiation-hc-writ.md</strong></td>
+                                <td>Life policy S. 45 dispute</td>
+                                <td>Kerala High Court</td>
+                            </tr>
+                        </tbody>
+                    </table>
+                </div>
+
+                <!-- Service Tribunals -->
+                <div class="template-detail">
+                    <h3>👔 Service Tribunals (3)</h3>
+                    <table>
+                        <thead>
+                            <tr>
+                                <th>Template</th>
+                                <th>Use For</th>
+                                <th>Forum</th>
+                            </tr>
+                        </thead>
+                        <tbody>
+                            <tr>
+                                <td><strong>service-tribunal-kat-original-application.md</strong></td>
+                                <td>State govt employee OA</td>
+                                <td>KAT Ernakulam</td>
+                            </tr>
+                            <tr>
+                                <td><strong>service-tribunal-kat-reply-statement.md</strong></td>
+                                <td>State / dept reply</td>
+                                <td>KAT Ernakulam</td>
+                            </tr>
+                            <tr>
+                                <td><strong>service-tribunal-cat-oa-central.md</strong></td>
+                                <td>Central govt / PSU OA</td>
+                                <td>CAT (jurisdiction by posting)</td>
+                            </tr>
+                        </tbody>
+                    </table>
+                </div>
+
+                <!-- MACT -->
+                <div class="template-detail">
+                    <h3>🚗 MACT (1)</h3>
+                    <table>
+                        <thead>
+                            <tr>
+                                <th>Template</th>
+                                <th>Use For</th>
+                            </tr>
+                        </thead>
+                        <tbody>
+                            <tr>
+                                <td><strong>mact-claim-petition-166.md</strong></td>
+                                <td>Motor accident claim — S. 166 MV Act (injury/death, compensation heads)</td>
+                            </tr>
+                        </tbody>
+                    </table>
+                </div>
+
+                <!-- Land & Agriculture -->
+                <div class="template-detail">
+                    <h3>🌾 Land & Agriculture (Kerala) (3)</h3>
+                    <table>
+                        <thead>
+                            <tr>
+                                <th>Template</th>
+                                <th>Use For</th>
+                            </tr>
+                        </thead>
+                        <tbody>
+                            <tr>
+                                <td><strong>land-plaint-partition-suit.md</strong></td>
+                                <td>Partition / separate possession (survey schedule, KLR Act notes)</td>
+                            </tr>
+                            <tr>
+                                <td><strong>land-tenancy-eviction-kerala.md</strong></td>
+                                <td>Tenancy, rent arrears, eviction — Kerala Land Reforms Act</td>
+                            </tr>
+                            <tr>
+                                <td><strong>land-assignment-annulment-writ.md</strong></td>
+                                <td>Patta / assignment / Tahsildar orders — Art. 226</td>
+                            </tr>
+                        </tbody>
+                    </table>
+                </div>
+
+                <!-- POCSO -->
+                <div class="template-detail">
+                    <h3>🛡️ POCSO (2)</h3>
+                    <p><strong>Sensitive matters:</strong> Coordinate with CWC, support person, senior counsel</p>
+                    <table>
+                        <thead>
+                            <tr>
+                                <th>Template</th>
+                                <th>Use For</th>
+                            </tr>
+                        </thead>
+                        <tbody>
+                            <tr>
+                                <td><strong>pocso-complaint-victim-counsel.md</strong></td>
+                                <td>Victim-side complaint / court brief (identity protection)</td>
+                            </tr>
+                            <tr>
+                                <td><strong>pocso-bail-opposition.md</strong></td>
+                                <td>Bail opposition (prosecution) + defence bail outline</td>
+                            </tr>
+                        </tbody>
+                    </table>
+                </div>
+
+                <!-- Corporate -->
+                <div class="template-detail">
+                    <h3>🏢 Corporate (4)</h3>
+                    <table>
+                        <thead>
+                            <tr>
+                                <th>Template</th>
+                                <th>Use For</th>
+                                <th>Forum</th>
+                            </tr>
+                        </thead>
+                        <tbody>
+                            <tr>
+                                <td><strong>corporate-nclt-ibc-section7-petition.md</strong></td>
+                                <td>IBC S.7 — financial creditor</td>
+                                <td>NCLT Kochi</td>
+                            </tr>
+                            <tr>
+                                <td><strong>corporate-oppression-mismanagement-241.md</strong></td>
+                                <td>S. 241–242 oppression / mismanagement</td>
+                                <td>NCLT Kochi</td>
+                            </tr>
+                            <tr>
+                                <td><strong>corporate-writ-226-company-law.md</strong></td>
+                                <td>ROC / MCA orders</td>
+                                <td>Kerala High Court</td>
+                            </tr>
+                            <tr>
+                                <td><strong>corporate-commercial-suit-opc.md</strong></td>
+                                <td>SHA / commercial breach</td>
+                                <td>Commercial Court</td>
+                            </tr>
+                        </tbody>
+                    </table>
+                </div>
+
+                <!-- Kerala Rent Act -->
+                <div class="template-detail">
+                    <h3>🏠 Kerala Rent Act (1)</h3>
+                    <table>
+                        <thead>
+                            <tr>
+                                <th>Template</th>
+                                <th>Use For</th>
+                            </tr>
+                        </thead>
+                        <tbody>
+                            <tr>
+                                <td><strong>rent-kerala-building-eviction-petition.md</strong></td>
+                                <td>Building eviction — Kerala Buildings (Lease & Rent Control) Act, 1965 (S. 11 grounds)</td>
+                            </tr>
+                        </tbody>
+                    </table>
+                </div>
+
+                <!-- Arbitration -->
+                <div class="template-detail">
+                    <h3>⚖️ Arbitration (2)</h3>
+                    <table>
+                        <thead>
+                            <tr>
+                                <th>Template</th>
+                                <th>Use For</th>
+                            </tr>
+                        </thead>
+                        <tbody>
+                            <tr>
+                                <td><strong>arbitration-section-9-interim-relief.md</strong></td>
+                                <td>Interim measure before/during arbitration (injunction, freeze accounts)</td>
+                            </tr>
+                            <tr>
+                                <td><strong>arbitration-section-11-appointment.md</strong></td>
+                                <td>Appointment of arbitrator (deadlock)</td>
+                            </tr>
+                        </tbody>
+                    </table>
+                </div>
+
+                <!-- Labour Court -->
+                <div class="template-detail">
+                    <h3>⚒️ Labour Court / ID Act (2)</h3>
+                    <table>
+                        <thead>
+                            <tr>
+                                <th>Template</th>
+                                <th>Use For</th>
+                            </tr>
+                        </thead>
+                        <tbody>
+                            <tr>
+                                <td><strong>labour-court-reference-industrial-dispute.md</strong></td>
+                                <td>Charter of demands, statement of claim, termination dispute (post S. 10 reference)</td>
+                            </tr>
+                            <tr>
+                                <td><strong>labour-court-claim-wages-bonus.md</strong></td>
+                                <td>Wages, overtime, bonus, gratuity, terminal benefits</td>
+                            </tr>
+                        </tbody>
+                    </table>
+                </div>
+
+                <!-- Helper -->
+                <div class="template-detail">
+                    <h3>📋 Helper (1)</h3>
+                    <table>
+                        <thead>
+                            <tr>
+                                <th>Template</th>
+                                <th>Use For</th>
+                            </tr>
+                        </thead>
+                        <tbody>
+                            <tr>
+                                <td><strong>master-variable-sheet.md</strong></td>
+                                <td>Variables + forum picker — fill first for every matter</td>
+                            </tr>
+                        </tbody>
+                    </table>
+                </div>
+
+            </div>
+        </div>
+    </section>
+
+    <footer>
+        <div class="container">
+            <p>&copy; 2026 Legal Re-entry Hub | Kerala Practice Guide</p>
+            <p class="disclaimer">Not legal advice. All templates require senior review before filing.</p>
+        </div>
+    </footer>
+
+    <script src="js/script.js"></script>
+</body>
+</html>
